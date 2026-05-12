@@ -4,7 +4,11 @@
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\maxim\\\\Downloads\\\\uigen\\\\uigen\" -Force)",
       "Bash(Select-Object Name, PSIsContainer)",
       "Bash(Format-Table -AutoSize)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "PowerShell(\\(Get-Item \"c:\\\\Users\\\\maxim\\\\Downloads\\\\uigen\\\\uigen\\\\src\\\\generated\\\\prisma\\\\query_engine-windows.dll.node\"\\).Length / 1MB)",
+      "Bash(git commit -m ' *)",
+      "mcp__playwright",
+      "Bash(npx playwright *)"
     ]
   }
 }
